@@ -1,0 +1,6 @@
+{
+  "name": "TechHire AI",
+  "description": "Experience realistic technical hiring assessments inspired by modern tech industry recruitment processes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
